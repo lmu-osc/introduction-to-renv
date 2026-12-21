@@ -1,119 +1,119 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://lmu-osc.github.io/introduction-to-renv/footer/accessibilty.html</loc>
-    <lastmod>2026-12-07T03:53:44.912Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lmu-osc.github.io/introduction-to-renv/footer/imprint.html</loc>
-    <lastmod>2026-12-07T03:53:44.912Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lmu-osc.github.io/introduction-to-renv/about-renv/recap.html</loc>
-    <lastmod>2026-12-07T03:53:44.882Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lmu-osc.github.io/introduction-to-renv/about-renv/starting-details.html</loc>
-    <lastmod>2026-12-07T03:53:44.882Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lmu-osc.github.io/introduction-to-renv/LICENSE.html</loc>
-    <lastmod>2026-12-07T03:53:44.880Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lmu-osc.github.io/introduction-to-renv/exercises/example-restore.html</loc>
-    <lastmod>2026-12-07T03:53:44.911Z</lastmod>
+    <loc>https://lmu-osc.github.io/introduction-to-renv/exercises/example-explicit-record.html</loc>
+    <lastmod>2026-12-21T01:43:35.469Z</lastmod>
   </url>
   <url>
     <loc>https://lmu-osc.github.io/introduction-to-renv/exercises/example-init-snapshot.html</loc>
-    <lastmod>2026-12-07T03:53:44.911Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lmu-osc.github.io/introduction-to-renv/background/overview-slides.html</loc>
-    <lastmod>2026-12-07T03:53:44.911Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lmu-osc.github.io/introduction-to-renv/background/index.html</loc>
-    <lastmod>2026-12-07T03:53:44.911Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lmu-osc.github.io/introduction-to-renv/background/dependencies-in-r.html</loc>
-    <lastmod>2026-12-07T03:53:44.911Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lmu-osc.github.io/introduction-to-renv/about.html</loc>
-    <lastmod>2026-12-07T03:53:44.882Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lmu-osc.github.io/introduction-to-renv/extra-content/rig.html</loc>
-    <lastmod>2026-12-07T03:53:44.911Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lmu-osc.github.io/introduction-to-renv/extra-content/caching.html</loc>
-    <lastmod>2026-12-07T03:53:44.911Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lmu-osc.github.io/introduction-to-renv/extra-content/embed-and-use.html</loc>
-    <lastmod>2026-12-07T03:53:44.911Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lmu-osc.github.io/introduction-to-renv/LICENSE-CODE.html</loc>
-    <lastmod>2026-12-07T03:53:44.880Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lmu-osc.github.io/introduction-to-renv/extra-content/troubleshooting.html</loc>
-    <lastmod>2026-12-07T03:53:44.911Z</lastmod>
+    <lastmod>2026-12-21T01:43:35.470Z</lastmod>
   </url>
   <url>
     <loc>https://lmu-osc.github.io/introduction-to-renv/extra-content/index.html</loc>
-    <lastmod>2026-12-07T03:53:44.911Z</lastmod>
+    <lastmod>2026-12-21T01:43:35.471Z</lastmod>
   </url>
   <url>
-    <loc>https://lmu-osc.github.io/introduction-to-renv/extra-content/advanced-topics.html</loc>
-    <lastmod>2026-12-07T03:53:44.911Z</lastmod>
+    <loc>https://lmu-osc.github.io/introduction-to-renv/extra-content/rig.html</loc>
+    <lastmod>2026-12-21T01:43:35.471Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lmu-osc.github.io/introduction-to-renv/extra-content/caching.html</loc>
+    <lastmod>2026-12-21T01:43:35.471Z</lastmod>
   </url>
   <url>
     <loc>https://lmu-osc.github.io/introduction-to-renv/outline.html</loc>
-    <lastmod>2026-12-07T03:53:44.912Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lmu-osc.github.io/introduction-to-renv/background/technical-definitions.html</loc>
-    <lastmod>2026-12-07T03:53:44.911Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lmu-osc.github.io/introduction-to-renv/background/intro-dependencies.html</loc>
-    <lastmod>2026-12-07T03:53:44.911Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lmu-osc.github.io/introduction-to-renv/background/computational-reproducibility.html</loc>
-    <lastmod>2026-12-07T03:53:44.911Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lmu-osc.github.io/introduction-to-renv/exercises/example-explicit-record.html</loc>
-    <lastmod>2026-12-07T03:53:44.911Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lmu-osc.github.io/introduction-to-renv/exercises/index.html</loc>
-    <lastmod>2026-12-07T03:53:44.911Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lmu-osc.github.io/introduction-to-renv/index.html</loc>
-    <lastmod>2026-12-07T03:53:44.912Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lmu-osc.github.io/introduction-to-renv/about-renv/restoring-a-project.html</loc>
-    <lastmod>2026-12-07T03:53:44.882Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lmu-osc.github.io/introduction-to-renv/about-renv/index.html</loc>
-    <lastmod>2026-12-07T03:53:44.881Z</lastmod>
+    <lastmod>2026-12-21T01:43:35.471Z</lastmod>
   </url>
   <url>
     <loc>https://lmu-osc.github.io/introduction-to-renv/about-renv/renv-getting-started.html</loc>
-    <lastmod>2026-12-07T03:53:44.882Z</lastmod>
+    <lastmod>2026-12-21T01:43:35.438Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lmu-osc.github.io/introduction-to-renv/about-renv/restoring-a-project.html</loc>
+    <lastmod>2026-12-21T01:43:35.438Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lmu-osc.github.io/introduction-to-renv/about-renv/starting-details.html</loc>
+    <lastmod>2026-12-21T01:43:35.438Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lmu-osc.github.io/introduction-to-renv/footer/accessibilty.html</loc>
+    <lastmod>2026-12-21T01:43:35.471Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lmu-osc.github.io/introduction-to-renv/background/overview-slides.html</loc>
+    <lastmod>2026-12-21T01:43:35.469Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lmu-osc.github.io/introduction-to-renv/background/index.html</loc>
+    <lastmod>2026-12-21T01:43:35.469Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lmu-osc.github.io/introduction-to-renv/background/dependencies-in-r.html</loc>
+    <lastmod>2026-12-21T01:43:35.469Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lmu-osc.github.io/introduction-to-renv/about.html</loc>
+    <lastmod>2026-12-21T01:43:35.438Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lmu-osc.github.io/introduction-to-renv/LICENSE-CODE.html</loc>
+    <lastmod>2026-12-21T01:43:35.436Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lmu-osc.github.io/introduction-to-renv/LICENSE.html</loc>
+    <lastmod>2026-12-21T01:43:35.436Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lmu-osc.github.io/introduction-to-renv/background/technical-definitions.html</loc>
+    <lastmod>2026-12-21T01:43:35.469Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lmu-osc.github.io/introduction-to-renv/background/computational-reproducibility.html</loc>
+    <lastmod>2026-12-21T01:43:35.469Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lmu-osc.github.io/introduction-to-renv/background/intro-dependencies.html</loc>
+    <lastmod>2026-12-21T01:43:35.469Z</lastmod>
   </url>
   <url>
     <loc>https://lmu-osc.github.io/introduction-to-renv/footer/privacy.html</loc>
-    <lastmod>2026-12-07T03:53:44.912Z</lastmod>
+    <lastmod>2026-12-21T01:43:35.471Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lmu-osc.github.io/introduction-to-renv/footer/imprint.html</loc>
+    <lastmod>2026-12-21T01:43:35.471Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lmu-osc.github.io/introduction-to-renv/about-renv/recap.html</loc>
+    <lastmod>2026-12-21T01:43:35.438Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lmu-osc.github.io/introduction-to-renv/about-renv/index.html</loc>
+    <lastmod>2026-12-21T01:43:35.437Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lmu-osc.github.io/introduction-to-renv/index.html</loc>
+    <lastmod>2026-12-21T01:43:35.471Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lmu-osc.github.io/introduction-to-renv/extra-content/advanced-topics.html</loc>
+    <lastmod>2026-12-21T01:43:35.470Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lmu-osc.github.io/introduction-to-renv/extra-content/troubleshooting.html</loc>
+    <lastmod>2026-12-21T01:43:35.471Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lmu-osc.github.io/introduction-to-renv/extra-content/embed-and-use.html</loc>
+    <lastmod>2026-12-21T01:43:35.471Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lmu-osc.github.io/introduction-to-renv/exercises/example-restore.html</loc>
+    <lastmod>2026-12-21T01:43:35.470Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lmu-osc.github.io/introduction-to-renv/exercises/index.html</loc>
+    <lastmod>2026-12-21T01:43:35.470Z</lastmod>
   </url>
 </urlset>
